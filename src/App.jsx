@@ -1,11 +1,11 @@
 import { useState } from "react";
 import "./App.css";
-import Hero from "./Hero";
-import Part from "./Part";
-import Quality from "./Quality";
-import Partners from "./Partners";
-import WeOffer from "./WeOffer";
-import Games from "./Games";
+import Hero from "./Pages/Hero";
+import Part from "./Pages/Part";
+import Quality from "./Pages/Quality";
+import Partners from "./Pages/Partners";
+import WeOffer from "./Pages/WeOffer";
+import Games from "./Pages/Games/Index";
 
 function App() {
   const [showMenu, setShowMenu] = useState(false);
