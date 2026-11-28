@@ -1,4 +1,3 @@
-import React from "react";
 
 const partners = [
   {
@@ -30,7 +29,7 @@ const partners = [
 
 const Partners = () => {
   return (
-    <div className="mt-[100px] flex flex-wrap gap-4 justify-center lg:justify-between items-center mx-auto px-10 lg:px-4 pb-20 pt-10 max-w-7xl">
+    <div className="mt-[100px] flex flex-wrap gap-4 justify-center lg:justify-between items-center mx-auto px-5 sm:px-8 lg:px-10 xl:px-12 2xl:px-16 pb-20 pt-10 max-w-7xl">
       {partners.map((map) => (
         <div className="relative" key={map.id}>
           <div className="z-20 hover:opacity-0 transition duration-300 w-[150px] h-[142px] absolute">

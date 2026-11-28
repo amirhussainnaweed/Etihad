@@ -1,6 +1,7 @@
-import React, { useState } from "react";
-import { BookOpen, Gamepad, Gamepad2 } from "lucide-react";
+import { useState } from "react";
+import { BookOpen, Gamepad2 } from "lucide-react";
 import { FaPlay } from "react-icons/fa";
+import SnakeGame from "./SnakeGame";
 
 const games = [
   {
@@ -63,6 +64,7 @@ const games = [
 
 const Games = () => {
   const [activeSection, setActiveSection] = useState("educational");
+  const [activeGame, setActiveGame] = useState(null);
   const filteredGames = games.filter((game) =>
     activeSection === "fun"
       ? game.category === "سرگرمی"
@@ -71,7 +73,7 @@ const Games = () => {
   return (
     <div
       dir="rtl"
-      className="gap-15 flex flex-col flex-wrap mx-auto px-10 lg:px-4 pb-20 pt-20 max-w-7xl"
+      className="gap-15 flex flex-col flex-wrap mx-auto px-5 sm:px-8 lg:px-10 xl:px-12 2xl:px-16 pb-20 pt-20 max-w-7xl"
     >
       <div className="flex flex-wrap justify-between items-center w-full">
         <div className="gap-6 flex flex-col flex-wrap">
@@ -164,7 +166,9 @@ const Games = () => {
               {/* Play Button */}
               <button
                 type="button"
-                onClick={() => onPlay?.(game)}
+                onClick={() => {
+                  if (game.id === 7) setActiveGame(game);
+                }}
                 className="mt-auto flex min-h-[45px] w-full items-center justify-center gap-2.5 rounded-full bg-gradient-to-r from-[#ff762c] to-[#ff4e1f] text-[15px] font-bold text-white transition-all duration-300 hover:-translate-y-0.5 hover:from-[#ff6525] hover:to-[#ed3e12] hover:shadow-lg hover:shadow-orange-500/30 active:scale-[0.98]"
               >
                 <FaPlay className="text-xs" />
@@ -174,6 +178,10 @@ const Games = () => {
           </div>
         ))}
       </div>
+
+      {activeGame?.id === 7 && (
+        <SnakeGame open onClose={() => setActiveGame(null)} />
+      )}
     </div>
   );
 };

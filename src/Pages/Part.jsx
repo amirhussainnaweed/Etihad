@@ -1,4 +1,3 @@
-import React from "react";
 
 const partArray = [
   {
@@ -23,15 +22,15 @@ const partArray = [
 
 const Part = () => {
   return (
-    <div dir="rtl" className="flex justify-center items-center mx-auto px-10 lg:px-4 pb-20 pt-10 max-w-7xl">
+    <div dir="rtl" className="flex justify-center items-center mx-auto px-5 sm:px-8 lg:px-10 xl:px-12 2xl:px-16 pb-20 pt-10 max-w-7xl">
       <div className="flex xl:justify-between justify-center w-full flex-wrap gap-6">
         {
         partArray.map((item) => (
-          <div key={item.id} className="bg-[#fff] w-[328px] h-[300px] px-10 justify-center items-start gap-2 shadow-xl shadow-gray-300 flex flex-col">
-            <img src={item.icon} alt="" className="w-[70px] h-[76px]" />
-            <h1 className="font-bold text-[24px]">{item.title}</h1>
+          <div key={item.id} className="bg-[#fff] w-full max-w-[360px] xl:w-[360px] h-[250px] px-8 py-5 justify-center items-start gap-2 rounded-2xl shadow-xl shadow-gray-300 flex flex-col">
+            <img src={item.icon} alt="" className="w-[58px] h-[62px]" />
+            <h1 className="font-bold text-[22px] leading-tight">{item.title}</h1>
             <div className="w-[50px] h-[2px] bg-[#E74040]"></div>
-            <p className="">{item.des}</p>
+            <p className="text-sm leading-6">{item.des}</p>
           </div>
         ))
       }

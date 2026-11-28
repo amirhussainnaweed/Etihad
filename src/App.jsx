@@ -8,9 +8,9 @@ import WeOffer from "./Pages/WeOffer";
 import Games from "./Pages/Games/Index";
 
 function App() {
-  const [showMenu, setShowMenu] = useState(false);
+  const [, setShowMenu] = useState(false);
   return (
-    <div className="relative">
+    <div className="relative isolate">
       {/* <div
         className={`lg:hidden transition duration-1000 fixed inset-0 bg-black/30 backdrop-blur-sm z-[999] transition-opacity duration-300 ${
           showMenu
@@ -19,10 +19,10 @@ function App() {
         }`}
       ></div> */}
 
-      <div className="relative z-[30] lg:z-[10]">
+      <div className="relative">
         <Hero onMenuToggle={setShowMenu} />
       </div>
-      <div className="-mt-10 lg:-mt-60 z-[20] relative">
+      <div className="-mt-10 lg:-mt-50 z-[20] relative">
         <Part />
       </div>
       <Quality />
