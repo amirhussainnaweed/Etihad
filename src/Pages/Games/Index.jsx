@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { BookOpen, Gamepad2 } from "lucide-react";
 import { FaPlay } from "react-icons/fa";
+import MathGame from "./MathGame";
 import SnakeGame from "./SnakeGame";
 
 const games = [
@@ -167,7 +168,7 @@ const Games = () => {
               <button
                 type="button"
                 onClick={() => {
-                  if (game.id === 7) setActiveGame(game);
+                  if (game.id === 1 || game.id === 7) setActiveGame(game);
                 }}
                 className="mt-auto flex min-h-[45px] w-full items-center justify-center gap-2.5 rounded-full bg-gradient-to-r from-[#ff762c] to-[#ff4e1f] text-[15px] font-bold text-white transition-all duration-300 hover:-translate-y-0.5 hover:from-[#ff6525] hover:to-[#ed3e12] hover:shadow-lg hover:shadow-orange-500/30 active:scale-[0.98]"
               >
@@ -181,6 +182,9 @@ const Games = () => {
 
       {activeGame?.id === 7 && (
         <SnakeGame open onClose={() => setActiveGame(null)} />
+      )}
+      {activeGame?.id === 1 && (
+        <MathGame open onClose={() => setActiveGame(null)} />
       )}
     </div>
   );
