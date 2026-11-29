@@ -3,6 +3,7 @@ import { BookOpen, Gamepad2 } from "lucide-react";
 import { FaPlay } from "react-icons/fa";
 import MathGame from "./MathGame";
 import SnakeGame from "./SnakeGame";
+import EndlessRunGame from "./EndlessRunGame";
 
 const games = [
   {
@@ -59,7 +60,7 @@ const games = [
     category: "سرگرمی",
     img: "/games/8_run_for_ever.png",
     name: "دوش نامحدود",
-    des: "خیز بزنید، بدوید، و امتیاز جمع کنید تا جایی که میتوانید",
+    des: "بدویید، از موانع کنار بروید و سکه جمع کنید تا رکورد تازه بسازید",
   },
 ];
 
@@ -168,7 +169,9 @@ const Games = () => {
               <button
                 type="button"
                 onClick={() => {
-                  if (game.id === 1 || game.id === 7) setActiveGame(game);
+                  if (game.id === 1 || game.id === 7 || game.id === 8) {
+                    setActiveGame(game);
+                  }
                 }}
                 className="mt-auto flex min-h-[45px] w-full items-center justify-center gap-2.5 rounded-full bg-gradient-to-r from-[#ff762c] to-[#ff4e1f] text-[15px] font-bold text-white transition-all duration-300 hover:-translate-y-0.5 hover:from-[#ff6525] hover:to-[#ed3e12] hover:shadow-lg hover:shadow-orange-500/30 active:scale-[0.98]"
               >
@@ -185,6 +188,9 @@ const Games = () => {
       )}
       {activeGame?.id === 1 && (
         <MathGame open onClose={() => setActiveGame(null)} />
+      )}
+      {activeGame?.id === 8 && (
+        <EndlessRunGame open onClose={() => setActiveGame(null)} />
       )}
     </div>
   );
