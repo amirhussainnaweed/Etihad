@@ -4,6 +4,7 @@ import { FaPlay } from "react-icons/fa";
 import MathGame from "./MathGame";
 import SnakeGame from "./SnakeGame";
 import EndlessRunGame from "./EndlessRunGame";
+import WordGame from "./WordGame";
 
 const games = [
   {
@@ -169,7 +170,7 @@ const Games = () => {
               <button
                 type="button"
                 onClick={() => {
-                  if (game.id === 1 || game.id === 7 || game.id === 8) {
+                  if (game.id === 1 || game.id === 2 || game.id === 7 || game.id === 8) {
                     setActiveGame(game);
                   }
                 }}
@@ -188,6 +189,9 @@ const Games = () => {
       )}
       {activeGame?.id === 1 && (
         <MathGame open onClose={() => setActiveGame(null)} />
+      )}
+      {activeGame?.id === 2 && (
+        <WordGame open onClose={() => setActiveGame(null)} />
       )}
       {activeGame?.id === 8 && (
         <EndlessRunGame open onClose={() => setActiveGame(null)} />
