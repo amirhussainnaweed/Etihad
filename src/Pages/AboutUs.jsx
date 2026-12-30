@@ -12,6 +12,7 @@ import {
   Target,
   Users,
 } from "lucide-react";
+import { Navbar } from "./Hero";
 
 const imagePath = (name) => `/about us/${name}`;
 
@@ -27,26 +28,7 @@ const AboutUs = () => {
 
   return (
     <div dir="rtl" lang="fa" className="min-h-screen overflow-x-clip bg-[#fffaf7] text-[#17233d]">
-      <header className="sticky top-0 z-50 border-b border-[#17233d]/10 bg-[#fffaf7]/85 backdrop-blur-xl">
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-5 px-5 py-4 sm:px-8 lg:px-10 xl:px-12">
-          <a href="/" className="flex items-center gap-3">
-            <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#ff6551] text-lg font-black text-white shadow-lg shadow-[#ff6551]/20">ات</span>
-            <span>
-              <span className="block text-[10px] font-black tracking-[0.2em] text-[#ff6551]">ETIHAD SCHOOL</span>
-              <span className="block text-base font-black sm:text-lg">لیسه عالی اتحاد</span>
-            </span>
-          </a>
-          <nav className="hidden items-center gap-7 text-sm font-bold text-[#5e6676] md:flex" aria-label="ناوبری صفحه درباره ما">
-            <a href="/" className="transition hover:text-[#ff6551]">خانه</a>
-            <a href="/about-us" className="text-[#ff6551]">درباره ما</a>
-            <a href="/#activities" className="transition hover:text-[#ff6551]">فعالیت‌ها</a>
-            <a href="#admissions" className="transition hover:text-[#ff6551]">پذیرش</a>
-          </nav>
-          <a href="#admissions" className="hidden items-center gap-2 rounded-full bg-[#17233d] px-5 py-3 text-xs font-black text-white transition hover:-translate-y-0.5 hover:bg-[#ff6551] sm:flex">
-            راهنمای پذیرش <ArrowLeft className="h-4 w-4" />
-          </a>
-        </div>
-      </header>
+      <Navbar activePage="about" />
 
       <main>
         <section className="relative mx-auto max-w-7xl px-5 pb-20 pt-14 sm:px-8 sm:pt-20 lg:px-10 lg:pb-28 lg:pt-24 xl:px-12">
