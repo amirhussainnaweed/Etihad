@@ -24,13 +24,13 @@ const Hero = ({ onMenuToggle }) => {
 
   const navigationItems = [
     { label: "خانه", href: "#home" },
-    { label: "درباره ما", href: "#about" },
+    { label: "درباره ما", href: "/about-us" },
     { label: "شاگردان ما", href: "#students" },
     { label: "فعالیت ها", href: "#activities" },
   ];
 
   return (
-    <div dir="rtl" lang="fa" className="relative h-auto">
+    <div id="home" dir="rtl" lang="fa" className="relative h-auto">
       <section className="relative">
         <div
           className={`fixed inset-0 z-[1001] bg-[#10233d]/45 backdrop-blur-sm transition-opacity duration-300 lg:hidden ${
@@ -41,52 +41,44 @@ const Hero = ({ onMenuToggle }) => {
           onClick={closeMenu}
         ></div>
 
-        <div className="fixed inset-x-0 top-0 z-[1002] border-b border-slate-200/70 bg-white/80 shadow-sm backdrop-blur-xl">
-          <div className="flex items-center justify-between mx-auto max-w-7xl px-5 py-4 sm:px-8 lg:px-10 xl:px-12 2xl:px-16 lg:py-5">
-          <div className="justify-between items-center gap-20 hidden lg:flex">
-            <ul className="font-bold text-[14px] leading-[24px] tracking-[0.2px] text-[#737373] flex gap-6">
-              <li>
-                <a href="">خانه</a>
-              </li>
-              <li>
-                <a href="">درباره ما</a>
-              </li>
-              <li>
-                <a href="">شاگردان ما</a>
-              </li>
-              <li>
-                <a href="">فعالیت ها</a>
-              </li>
-            </ul>
-            <h1 className="font-bold text-[24px] leading-[32px] tracking-[0.1px]">
-              لیسه عالی اتحاد
-            </h1>
-          </div>
-          <div className="flex justify-between gap-8">
-            <button className="cursor-pointer font-bold leading-5 tracking-[0.2px] text-[16px] text-[#FF6551]">
-              ورود
-            </button>
-            <button className="cursor-pointer rounded-md w-[137px] h-[52px] bg-[#FF6551] font-bold leading-5 tracking-[0.2px] text-[16px] text-white">
-              پیوستن با ما
-            </button>
-          </div>
+        <header className="fixed inset-x-0 top-0 z-[1002] border-b border-[#17233d]/10 bg-[#fffaf7]/85 shadow-sm backdrop-blur-xl">
+          <div className="mx-auto flex max-w-7xl items-center justify-between gap-5 px-5 py-3.5 sm:px-8 lg:px-10 xl:px-12 2xl:px-16">
+            <a href="/" className="flex shrink-0 items-center gap-3">
+              <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#FF6551] text-lg font-black text-white shadow-lg shadow-[#FF6551]/20">ات</span>
+              <span>
+                <span className="block text-[10px] font-black tracking-[0.2em] text-[#FF6551]">ETIHAD SCHOOL</span>
+                <span className="block text-base font-black text-[#17233d] sm:text-lg">لیسه عالی اتحاد</span>
+              </span>
+            </a>
 
-          <div className="block lg:hidden">
-            <button
-              type="button"
-              onClick={handleMenuToggle}
-              aria-label={show ? "بستن منو" : "باز کردن منو"}
-              aria-expanded={show}
-              tabIndex={show ? -1 : 0}
-              className={`relative z-[1001] flex h-11 w-11 items-center justify-center rounded-2xl border border-slate-200 bg-white/80 text-[#26335D] shadow-sm backdrop-blur-sm transition-all duration-200 hover:border-[#FF6551] hover:text-[#FF6551] ${
-                show ? "pointer-events-none opacity-0" : "opacity-100"
-              }`}
-            >
-              <Menu className="h-6 w-6" />
-            </button>
+            <nav className="hidden items-center gap-7 text-sm font-bold text-[#5e6676] lg:flex" aria-label="ناوبری اصلی">
+              {navigationItems.map((item, index) => (
+                <a key={item.href} href={item.href} className={`transition hover:text-[#FF6551] ${index === 0 ? "text-[#FF6551]" : ""}`}>
+                  {item.label}
+                </a>
+              ))}
+            </nav>
+
+            <div className="flex items-center gap-2 sm:gap-3">
+              <button type="button" className="hidden rounded-full px-3 py-2 text-sm font-black text-[#FF6551] transition hover:bg-[#fff0eb] sm:block">
+                ورود
+              </button>
+              <a href="/about-us#admissions" className="hidden items-center rounded-full bg-[#17233d] px-5 py-3 text-xs font-black text-white transition hover:-translate-y-0.5 hover:bg-[#FF6551] sm:inline-flex">
+                پیوستن با ما
+              </a>
+              <button
+                type="button"
+                onClick={handleMenuToggle}
+                aria-label={show ? "بستن منو" : "باز کردن منو"}
+                aria-expanded={show}
+                tabIndex={show ? -1 : 0}
+                className={`relative z-[1001] flex h-11 w-11 items-center justify-center rounded-2xl border border-[#17233d]/10 bg-white/80 text-[#17233d] shadow-sm transition-all duration-200 hover:border-[#FF6551] hover:text-[#FF6551] lg:hidden ${show ? "pointer-events-none opacity-0" : "opacity-100"}`}
+              >
+                <Menu className="h-6 w-6" />
+              </button>
+            </div>
           </div>
-          </div>
-        </div>
+        </header>
 
         {/* ===============================================Hero main section=============================================== */}
 

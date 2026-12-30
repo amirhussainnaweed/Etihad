@@ -6,9 +6,16 @@ import Quality from "./Pages/Quality";
 import Partners from "./Pages/Partners";
 import WeOffer from "./Pages/WeOffer";
 import Games from "./Pages/Games/Index";
+import AboutUs from "./Pages/AboutUs";
 
 function App() {
+  const isAboutPage = window.location.pathname.replace(/\/$/, "") === "/about-us";
   const [, setShowMenu] = useState(false);
+
+  if (isAboutPage) {
+    return <AboutUs />;
+  }
+
   return (
     <div className="relative isolate">
       {/* <div
