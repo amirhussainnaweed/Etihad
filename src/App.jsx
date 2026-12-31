@@ -6,16 +6,23 @@ import Partners from "./Pages/Partners";
 import WeOffer from "./Pages/WeOffer";
 import Games from "./Pages/Games/Index";
 import AboutUs from "./Pages/AboutUs";
+import Students from "./Pages/Students";
 
 function App() {
-  const isAboutPage = window.location.pathname.replace(/\/$/, "") === "/about-us";
+  const currentPath = window.location.pathname.replace(/\/$/, "");
+  const isAboutPage = currentPath === "/about-us";
+  const isStudentsPage = currentPath === "/students";
 
   if (isAboutPage) {
     return <AboutUs />;
   }
 
+  if (isStudentsPage) {
+    return <Students />;
+  }
+
   return (
-    <div className="relative isolate">
+    <div dir="rtl" lang="fa" className="relative isolate">
       <Navbar activePage="home" />
       <div className="relative">
         <Hero />

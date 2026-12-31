@@ -58,7 +58,9 @@ const WeOffer = () => {
             </div>
             <h2 className="text-3xl font-black leading-[1.35] tracking-tight sm:text-4xl lg:text-5xl">
               با پیوستن به خانوادهٔ اتحاد،
-              <span className="mt-2 block text-[#ff8a73]">فراتر از امروز می‌روند</span>
+              <span className="mt-2 block text-[#ff8a73]">
+                فراتر از امروز می‌روند
+              </span>
             </h2>
             <p className="mt-6 max-w-xl text-base leading-8 text-slate-200 sm:text-lg">
               ما محیطی می‌سازیم که در آن هر شاگرد فرصت یادگیری، تجربه‌کردن و
@@ -86,7 +88,9 @@ const WeOffer = () => {
                 key={offer.id}
                 className="group relative flex min-h-[430px] flex-col overflow-hidden rounded-[28px] border border-white/10 bg-white/[0.08] shadow-[0_20px_60px_rgba(0,0,0,0.14)] backdrop-blur-sm transition duration-300 hover:-translate-y-2 hover:border-white/25 hover:bg-white/[0.12] hover:shadow-[0_24px_70px_rgba(0,0,0,0.24)]"
               >
-                <div className={`relative h-52 shrink-0 overflow-hidden bg-gradient-to-br ${offer.accent}`}>
+                <div
+                  className={`relative h-52 shrink-0 overflow-hidden bg-gradient-to-br ${offer.accent}`}
+                >
                   <div className="absolute -left-8 -top-10 h-36 w-36 rounded-full border-[18px] border-white/15" />
                   <div className="absolute -bottom-16 -right-10 h-44 w-44 rounded-full bg-white/15 blur-sm" />
 
@@ -99,7 +103,10 @@ const WeOffer = () => {
                   ) : (
                     <div className="relative z-10 flex h-full items-center justify-center">
                       <div className="flex h-28 w-28 items-center justify-center rounded-[34px] border border-white/30 bg-white/20 shadow-2xl backdrop-blur-sm">
-                        <Icon className="h-14 w-14 text-white" strokeWidth={1.5} />
+                        <Icon
+                          className="h-14 w-14 text-white"
+                          strokeWidth={1.5}
+                        />
                       </div>
                     </div>
                   )}
@@ -131,13 +138,14 @@ const WeOffer = () => {
         </div>
 
         <div className="mt-12 flex justify-center">
-          <button
+          <a
+            href="/about-us"
             type="button"
             className="group inline-flex min-h-14 items-center justify-center gap-3 rounded-full bg-white px-8 text-base font-black text-[#26335D] shadow-[0_12px_30px_rgba(0,0,0,0.16)] transition duration-300 hover:-translate-y-1 hover:bg-[#ffdfd7] hover:shadow-[0_16px_35px_rgba(0,0,0,0.22)]"
           >
             <span>با ما بیشتر آشنا شوید</span>
             <ArrowLeft className="h-5 w-5 transition duration-300 group-hover:-translate-x-1" />
-          </button>
+          </a>
         </div>
       </div>
     </section>
