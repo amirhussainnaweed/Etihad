@@ -67,10 +67,10 @@ const Students = () => {
       <Navbar activePage="students" />
 
       <main>
-        <section className="relative overflow-hidden px-5 pb-14 pt-14 sm:px-8 sm:pb-20 sm:pt-20 lg:px-10 xl:px-12">
+        <section className="relative overflow-hidden pb-14 pt-14 sm:pb-20 sm:pt-20">
           <div className="absolute -left-20 top-0 h-72 w-72 rounded-full bg-[#ffd7c4]/70 blur-3xl" />
           <div className="absolute -right-24 top-20 h-80 w-80 rounded-full bg-[#d8eeee]/80 blur-3xl" />
-          <div className="relative mx-auto max-w-7xl">
+          <div className="relative mx-auto max-w-7xl px-5 sm:px-8 lg:px-10 xl:px-12 2xl:px-16">
             <div className="grid items-end gap-10 lg:grid-cols-[1fr_.75fr]">
               <div>
                 <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-[#ff6551]/20 bg-white/75 px-4 py-2 text-xs font-black text-[#ff6551] shadow-sm">
@@ -127,8 +127,8 @@ const Students = () => {
           </div>
         </section>
 
-        <section className="px-5 pb-20 sm:px-8 lg:px-10 lg:pb-28 xl:px-12">
-          <div className="mx-auto max-w-7xl">
+        <section className="pb-20 lg:pb-28">
+          <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10 xl:px-12 2xl:px-16">
             <div className="mb-8 flex items-end justify-between gap-4">
               <div>
                 <p className="text-sm font-black text-[#ff6551]">{view === "graduated" ? "مسیرهای ادامه‌یافته" : "نسل در حال رشد"}</p>

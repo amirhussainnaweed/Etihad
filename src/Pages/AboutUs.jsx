@@ -31,7 +31,7 @@ const AboutUs = () => {
       <Navbar activePage="about" />
 
       <main>
-        <section className="relative mx-auto max-w-7xl px-5 pb-20 pt-14 sm:px-8 sm:pt-20 lg:px-10 lg:pb-28 lg:pt-24 xl:px-12">
+        <section className="relative mx-auto max-w-7xl px-5 pb-20 pt-14 sm:px-8 sm:pt-20 lg:px-10 lg:pb-28 lg:pt-24 xl:px-12 2xl:px-16">
           <div className="absolute -left-32 top-20 h-72 w-72 rounded-full bg-[#ffd7c4]/70 blur-3xl" />
           <div className="absolute -right-36 top-0 h-96 w-96 rounded-full bg-[#d9eef0]/70 blur-3xl" />
           <div className="relative grid items-center gap-12 lg:grid-cols-[.83fr_1.17fr] lg:gap-16">
@@ -79,8 +79,8 @@ const AboutUs = () => {
           </div>
         </section>
 
-        <section id="philosophy" className="bg-[#17233d] px-5 py-20 text-white sm:px-8 lg:py-28">
-          <div className="mx-auto grid max-w-7xl items-center gap-12 lg:grid-cols-[1.05fr_.95fr] lg:gap-20 lg:px-2">
+        <section id="philosophy" className="bg-[#17233d] py-20 text-white lg:py-28">
+          <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 sm:px-8 lg:grid-cols-[1.05fr_.95fr] lg:gap-20 lg:px-10 xl:px-12 2xl:px-16">
             <div className="relative order-2 lg:order-1">
               <div className="absolute -bottom-6 -left-6 h-28 w-28 rounded-3xl bg-[#ff6551]" />
               <div className="relative overflow-hidden rounded-[34px] border border-white/10 bg-white/10 p-3 shadow-2xl">
@@ -102,7 +102,7 @@ const AboutUs = () => {
           </div>
         </section>
 
-        <section id="numbers" className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-10 lg:py-28 xl:px-12">
+        <section id="numbers" className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-10 lg:py-28 xl:px-12 2xl:px-16">
           <div className="mb-10 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <div>
               <p className="text-sm font-black text-[#ff6551]">اتحاد در یک نگاه</p>
@@ -129,8 +129,8 @@ const AboutUs = () => {
           </div>
         </section>
 
-        <section id="activities" className="bg-[#f1f7f7] px-5 py-20 sm:px-8 lg:py-28">
-          <div className="mx-auto max-w-7xl lg:px-2">
+        <section id="activities" className="bg-[#f1f7f7] py-20 lg:py-28">
+          <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10 xl:px-12 2xl:px-16">
             <div className="max-w-2xl">
               <p className="text-sm font-black text-[#ff6551]">آنچه ما را متفاوت می‌سازد</p>
               <h2 className="mt-2 text-3xl font-black leading-tight sm:text-4xl">یادگیری در اتحاد، از دیوارهای صنف فراتر می‌رود.</h2>
@@ -152,7 +152,7 @@ const AboutUs = () => {
           </div>
         </section>
 
-        <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-10 lg:py-28 xl:px-12">
+        <section className="mx-auto max-w-7xl px-5 py-20 sm:px-8 lg:px-10 lg:py-28 xl:px-12 2xl:px-16">
           <div className="grid items-center gap-10 lg:grid-cols-[1.1fr_.9fr] lg:gap-16">
             <div>
               <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-[#ff6551]/10 text-[#ff6551]"><HeartHandshake className="h-7 w-7" /></div>
