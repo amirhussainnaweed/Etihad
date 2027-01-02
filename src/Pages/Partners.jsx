@@ -1,4 +1,3 @@
-
 const partners = [
   {
     id: 1,
@@ -22,8 +21,8 @@ const partners = [
   },
   {
     id: 5,
-    src: "partners/amazon.png",
-    yellowSrc: "partners/amazon.yellow.png",
+    src: "partners/muslim.png",
+    yellowSrc: "partners/muslim.yellow.png",
   },
 ];
 
