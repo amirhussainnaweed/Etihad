@@ -372,7 +372,7 @@ const AboutUs = () => {
         لیسه عالی اتحاد؛ با هم یاد می‌گیریم، با هم آینده می‌سازیم.
       </footer>
       <div className="fixed bottom-4 left-4 z-[70] rounded-full border border-sky-200/50 bg-blue-500/70 px-4 py-2 text-xs font-bold text-blue-100 shadow-[0_0_1.5rem_rgba(37,99,235,0.35)] backdrop-blur-md sm:bottom-5 sm:left-5 sm:px-5 sm:py-2.5 sm:text-sm">
-        Build with love By Amir Hussain
+        Built with love By Amir Hussain
       </div>
     </div>
   );
