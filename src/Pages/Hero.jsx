@@ -75,12 +75,6 @@ export const Navbar = ({ activePage = "home" }) => {
           </nav>
 
           <div className="flex items-center gap-2 sm:gap-3">
-            <button
-              type="button"
-              className="hidden rounded-full px-3 py-2 text-sm font-black text-[#FF6551] transition hover:bg-[#fff0eb] sm:block"
-            >
-              ورود
-            </button>
             <a
               href={joinHref}
               className="hidden items-center rounded-full bg-[#17233d] px-5 py-3 text-xs font-black text-white transition hover:-translate-y-0.5 hover:bg-[#FF6551] sm:inline-flex"
